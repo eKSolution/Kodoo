@@ -1,0 +1,44 @@
+name: الإبلاغ عن مشكلة · Report a problem
+description: شيء في Kodoo لا يعمل كما ينبغي. · Something in Kodoo does not work as it should.
+labels: [problem]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        شكراً لوقتك. اكتب بالعربية أو الإنجليزية. · Thank you for taking the time. Write in English or Arabic.
+  - type: textarea
+    id: what
+    attributes:
+      label: ماذا حدث؟ · What happened?
+      description: ماذا فعلت، وماذا توقعت، وماذا فعل Kodoo بدلاً منه. · What you did, what you expected, and what Kodoo did instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: خطوات تكرار المشكلة · Steps to see it again
+      placeholder: |
+        1.
+        2.
+        3.
+  - type: input
+    id: version
+    attributes:
+      label: إصدار Kodoo · Kodoo version
+      description: الإعدادات ← حول. · Settings → About.
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: إصدار Windows · Windows version
+      description: اضغط Win+R واكتب winver ثم Enter. · Press Win+R, type winver, press Enter.
+      placeholder: "Windows 11 24H2"
+  - type: textarea
+    id: extra
+    attributes:
+      label: صورة أو سجل (اختياري) · Screenshot or log (optional)
+      description: |
+        اسحب صورة إلى هنا. وسجل Kodoo في الإعدادات ← حول ← فتح مجلد البيانات ← logs. احذف أي شيء خاص أولاً.
+        Drag a screenshot here. Kodoo's log is in Settings → About → Open data folder → logs. Remove anything private first.

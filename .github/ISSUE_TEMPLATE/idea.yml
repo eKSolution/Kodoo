@@ -1,0 +1,16 @@
+name: اقتراح فكرة · Suggest an idea
+description: ميزة جديدة أو طريقة أفضل لشيء موجود. · A new feature or a better way to do something.
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: فكرتك · Your idea
+      description: ماذا تريد أن يفعل Kodoo؟ · What would you like Kodoo to do?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: كيف تفيدك · Why it helps
+      description: متى ستستخدمها؟ · When would you use it?
