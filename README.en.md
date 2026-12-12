@@ -132,13 +132,14 @@ On first start, a welcome window lists the shortcuts of the features that are on
 
 **You need:** Windows 10 (version 2004) or later, 64-bit.
 
-1. Open the [latest release](https://github.com/eKSolution/Kodoo/releases/latest) and download **Kodoo-Setup-x.y.z.exe**.
+1. Open the [latest release](https://github.com/eKSolution/Kodoo/releases/latest), scroll to the bottom of the page and,
+   under **Assets**, download the first file: **Kodoo-Setup-x.y.z.exe**. (The other files are not for installing.)
 2. Run it. No administrator rights are needed: Kodoo installs for your account only.
 3. Choose whether Kodoo starts with Windows (on by default), then finish.
 
-> **"Windows protected your PC"?** Kodoo is new and its installer is not code-signed yet, so Microsoft Defender
-> SmartScreen may warn you. Click **More info**, then **Run anyway**. You can check the file first: each release lists
-> its SHA-256 hash in the `.sha256` file beside the installer.
+> **"Windows protected your PC" when you first run the installer?** Kodoo is new and its installer is not code-signed
+> yet, so Microsoft Defender SmartScreen warns you. Don't click **Don't run**: click **More info**, then **Run anyway**.
+> You can check the file first: each release lists its SHA-256 hash in the `.sha256` file beside the installer.
 
 ## Updates
 

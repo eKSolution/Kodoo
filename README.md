@@ -133,13 +133,15 @@
 
 **المطلوب:** Windows 10 (الإصدار 2004) أو أحدث، نسخة 64-bit.
 
-1. افتح [آخر إصدار](https://github.com/eKSolution/Kodoo/releases/latest)، ونزّل الملف **Kodoo-Setup-x.y.z.exe**.
+1. افتح [آخر إصدار](https://github.com/eKSolution/Kodoo/releases/latest)، وانزل إلى آخر الصفحة، وتحت **Assets** نزّل
+   أول ملف: **Kodoo-Setup-x.y.z.exe**. (الملفات الأخرى ليست للتثبيت.)
 2. شغّله. لا يحتاج صلاحيات المسؤول، فهو يُثبَّت لحسابك فقط.
 3. اختر هل يعمل Kodoo مع بدء Windows (مفعّل افتراضياً)، ثم أكمل.
 
-> **ظهرت رسالة "Windows protected your PC"؟** ‏Kodoo جديد، وملف تثبيته غير موقّع رقمياً بعد، فقد يحذّرك
-> Microsoft Defender SmartScreen. اضغط **More info** ثم **Run anyway**. ويمكنك التحقق من الملف أولاً: بصمة
-> SHA-256 لكل إصدار في ملف `.sha256` بجانب ملف التثبيت.
+> **ظهرت رسالة «تمت حماية الكمبيوتر بواسطة Windows» (Windows protected your PC) عند أول تشغيل للمثبّت؟**
+> ‏Kodoo جديد، وملف تثبيته غير موقّع رقمياً بعد، فيحذّرك Microsoft Defender SmartScreen. لا تضغط **عدم التشغيل**
+> (Don't run)، بل اضغط **مزيد من المعلومات** (More info) ثم **تشغيل على أي حال** (Run anyway).
+> ويمكنك التحقق من الملف أولاً: بصمة SHA-256 لكل إصدار في ملف `.sha256` بجانب ملف التثبيت.
 
 ## التحديثات
 
