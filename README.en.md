@@ -45,7 +45,8 @@
 ### The dock and the island
 
 A glass dock in place of the Windows taskbar: your pinned and open apps, the clock, battery, network, sound, a small
-CPU and memory meter, and a power menu. At the top, a small island that opens with <kbd>Alt</kbd>+<kbd>Space</kbd>.
+CPU and memory meter, and a power menu. Clicking an app with several windows lists them, to open or close any of
+them from there. At the top, a small island that opens with <kbd>Alt</kbd>+<kbd>Space</kbd>.
 
 <p align="center"><img src="assets/screens/desktop-en.jpg" width="900" alt="Kodoo's dock, island and desktop clock"></p>
 
@@ -79,7 +80,7 @@ Copy some text and a small chip offers to summarise, translate, explain or rephr
 ### System tools
 
 A resources panel (CPU, memory, disk, network and drives), a quick clean, and a deep clean that shows each item's size
-before anything is deleted: temporary files, browser and app caches, Windows Update leftovers, logs and more.
+before anything is deleted: temporary files, browser and app caches, Windows Update leftovers, logs and more. And from the power menu: "Clean, then shut down".
 
 <p align="center"><img src="assets/screens/tools-en.png" width="420" alt="The resources panel"></p>
 
