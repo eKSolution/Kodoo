@@ -6,7 +6,8 @@
 
 <p align="center">
   A light, free companion for the Windows desktop.<br>
-  A glass dock, a smart island at the top of the screen, prayer times and everyday system tools, in one small app.
+  A glass dock, a smart island at the top of the screen, prayer times, everyday system tools and a little desktop companion, in one small app.<br>
+  It stands in for several separate tools and apps that together use many times what it does, and stays light on your PC: under 100 MB of memory, and next to no CPU while it waits.
 </p>
 
 <p align="center">
@@ -38,22 +39,27 @@
 ## Main features
 
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=bITBJ5H-BM4"><img src="assets/video-en.jpg" width="720" alt="Watch the Kodoo video on YouTube"></a><br>
-  <sub>Watch Kodoo in under two minutes (YouTube)</sub>
+  <a href="https://www.youtube.com/watch?v=PQTBAodllds"><img src="assets/video-en.jpg" width="720" alt="Watch the Kodoo video on YouTube"></a><br>
+  <sub>Watch Kodoo in three minutes (YouTube)</sub>
 </p>
 
 ### The dock and the island
 
-A glass dock in place of the Windows taskbar: your pinned and open apps, the clock, battery, network, sound, a small
-CPU and memory meter, and a power menu. Clicking an app with several windows lists them, to open or close any of
-them from there. At the top, a small island that opens with <kbd>Alt</kbd>+<kbd>Space</kbd>.
+A glass dock in place of the Windows taskbar: your pinned and open apps (Store apps with their own icons), the clock,
+battery, network, sound, a small CPU and memory meter, a power menu, and an optional Task View button for your windows
+and virtual desktops. Clicking an app with several windows lists them, to open or close any of them from there. Drop a
+file on an app's icon to open it there; <kbd>Shift</kbd>+click or a middle click opens a new copy. Right-click any icon
+for its menu, on a glass card.
+
+At the top, a small island that opens with <kbd>Alt</kbd>+<kbd>Space</kbd>: drag it left or right with the mouse or set
+its place in Settings, and right-click it to centre it again.
 
 <p align="center"><img src="assets/screens/desktop-en.jpg" width="900" alt="Kodoo's dock, island and desktop clock"></p>
 
 ### Launcher
 
-Apps, Windows settings, a calculator (`=`), recent VS Code projects (`{`) and web search, from one box.
-Type, then <kbd>Enter</kbd>.
+One box in the island for everything: apps, Windows settings, the calculator (`=`), recent VS Code projects (`{`),
+web search, and questions for the assistant (`?`). Type, then <kbd>Enter</kbd>.
 
 <p align="center"><img src="assets/screens/launcher-en.png" width="560" alt="The launcher in the island"></p>
 
@@ -93,11 +99,31 @@ PC, on the desktop alone or on the lock screen too. Change the accent and the wa
 
 ### Time and prayer
 
-A desktop clock with the Hijri date and Islamic occasions; prayer times worked out on your PC for your city or any
+A desktop clock with the Hijri date and Islamic occasions, its size and place set in Settings; prayer times worked out on your PC for your city or any
 other; the adhan, an optional reminder 5 to 20 minutes before each prayer, remembrance and hadith now and then;
 alarms and appointments. Windows "Do not disturb" silences the adhan, alarms and remembrance, and their cards still show.
 
 <p align="center"><img src="assets/screens/clock-en.png" width="560" alt="The desktop clock with prayer times"></p>
+
+### Companion (optional)
+
+A small character of your choice, 7amody, Kodoo or Laila, lives on the dock while the desktop is in front: it walks,
+jumps between the dock's parts, flies by balloon and by plane, has a coffee, works on its laptop, exercises, dances to
+your music, gives tips, and falls asleep if left alone. When a window opens it rests behind it, still and using
+nothing, until you are back on the desktop. Click it to play, double-click for a tip, drag it to move it, right-click
+to make it sleep, have a coffee or work for as long as you choose. Turn it on in Settings or from the welcome screen.
+
+**Latest news (optional):** now and then the character says the latest headline, with its source and a short tone.
+Choose the news language (Arabic or English, apart from the interface's), one or more of its sources (France 24, BBC,
+Sky News Arabia, CNN Arabic, DW, Euronews), your interests (general, politics, business, tech, sport, health, culture),
+and how often.
+
+<p align="center"><img src="assets/screens/companion-en.png" width="700" alt="The companion on the dock saying a tech headline"></p>
+
+### If Kodoo closes suddenly
+
+A small watchdog puts the Windows taskbar back as it was if Kodoo crashes or is ended by force, then opens Kodoo
+again. If that happens again soon after, it asks you first.
 
 ### Arabic and English
 
@@ -159,7 +185,8 @@ does not flash before Kodoo starts. Uninstalling Kodoo puts the taskbar setting 
 ## Privacy
 
 Kodoo has no accounts, no ads and no tracking. Your settings, chats and notes stay on your PC. Kodoo only goes online
-to check for updates, and to send your questions to the AI provider you set up yourself.
+to check for updates, to send your questions to the AI provider you set up yourself, and for features you turn on,
+such as the news and the picture of the day.
 Details: [PRIVACY.md](PRIVACY.md).
 
 ## Help and suggestions
