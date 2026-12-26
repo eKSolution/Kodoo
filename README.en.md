@@ -49,10 +49,13 @@ A glass dock in place of the Windows taskbar: your pinned and open apps (Store a
 battery, network, sound, a small CPU and memory meter, a power menu, and an optional Task View button for your windows
 and virtual desktops. Clicking an app with several windows lists them, to open or close any of them from there. Drop a
 file on an app's icon to open it there; <kbd>Shift</kbd>+click or a middle click opens a new copy. Right-click any icon
-for its menu, on a glass card.
+for its menu, on a glass card. In Settings you choose how much icons grow under the pointer, and whether app icons show
+in their own colours or outlined in the theme's colour, like the dock's other icons.
 
 At the top, a small island that opens with <kbd>Alt</kbd>+<kbd>Space</kbd>: drag it left or right with the mouse or set
-its place in Settings, and right-click it to centre it again.
+its place in Settings, and right-click it to centre it again. While music or a video plays in an app behind your
+windows, the island shows its title with previous, play/pause and next (optional); <kbd>Esc</kbd> in its first seconds
+folds it until the next track.
 
 <p align="center"><img src="assets/screens/desktop-en.jpg" width="900" alt="Kodoo's dock, island and desktop clock"></p>
 
