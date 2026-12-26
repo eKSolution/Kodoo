@@ -54,8 +54,12 @@ in their own colours or outlined in the theme's colour, like the dock's other ic
 
 At the top, a small island that opens with <kbd>Alt</kbd>+<kbd>Space</kbd>: drag it left or right with the mouse or set
 its place in Settings, and right-click it to centre it again. While music or a video plays in an app behind your
-windows, the island shows its title with previous, play/pause and next (optional); <kbd>Esc</kbd> in its first seconds
-folds it until the next track.
+windows, the island shows its title with previous, play/pause and next (optional); <kbd>Esc</kbd> folds it
+until the next track.
+
+The island also tells you, for a few seconds and without a sound, what matters on your PC: the charger and a low
+battery, the internet, a USB drive, a finished download, or an app using the microphone or camera. Each alert has its
+own switch. Type “timer 5 minutes” and the countdown stays in the island.
 
 <p align="center"><img src="assets/screens/desktop-en.jpg" width="900" alt="Kodoo's dock, island and desktop clock"></p>
 
@@ -91,18 +95,22 @@ Copy some text and a small chip offers to summarise, translate, explain or rephr
 A resources panel (CPU, memory, disk, network and drives), a quick clean, and a deep clean that shows each item's size
 before anything is deleted: temporary files, browser and app caches, Windows Update leftovers, logs and more. And from the power menu: "Clean, then shut down".
 
+"Lighten Windows" in Settings turns off the programs you do not need at start-up and removes the apps you choose from
+those that come with Windows, with a recommendation and a short explanation for each.
+
 <p align="center"><img src="assets/screens/tools-en.png" width="420" alt="The resources panel"></p>
 
 ### Accent colour and wallpapers
 
 Six Kodoo wallpapers, four of them in the accent colour you pick, Bing's "Picture of the day", or a picture from your
-PC, on the desktop alone or on the lock screen too. Change the accent and the wallpaper and dock follow it.
+PC, on the desktop alone or on the lock screen too. Change the accent and the wallpaper and dock follow it. Or let
+Kodoo take the accent from your picture.
 
 <p align="center"><img src="assets/screens/accent-en.jpg" width="900" alt="The same desktop in two accent colours"></p>
 
 ### Time and prayer
 
-A desktop clock with the Hijri date and Islamic occasions, its size and place set in Settings; prayer times worked out on your PC for your city or any
+A desktop clock with the Hijri date and Islamic occasions, in five digit styles, its size and place set in Settings; prayer times worked out on your PC for your city or any
 other; the adhan, an optional reminder 5 to 20 minutes before each prayer, remembrance and hadith now and then;
 alarms and appointments. Windows "Do not disturb" silences the adhan, alarms and remembrance, and their cards still show.
 
@@ -111,8 +119,9 @@ alarms and appointments. Windows "Do not disturb" silences the adhan, alarms and
 ### Companion (optional)
 
 A small character of your choice, 7amody, Kodoo or Laila, lives on the dock while the desktop is in front: it walks,
-jumps between the dock's parts, flies by balloon and by plane, has a coffee, works on its laptop, exercises, dances to
-your music, gives tips, and falls asleep if left alone. When a window opens it rests behind it, still and using
+jumps between the dock's parts, flies by balloon and by plane, has a coffee, works on its laptop, exercises, puts
+headphones on to listen along with you, gives tips, and falls asleep if left alone. In Ramadan, on the two Eids and
+on the other Islamic occasions it has clothes and drawings of its own and a short greeting once a day. When a window opens it rests behind it, still and using
 nothing, until you are back on the desktop. Click it to play, double-click for a tip, drag it to move it, right-click
 to make it sleep, have a coffee or work for as long as you choose. Turn it on in Settings or from the welcome screen.
 

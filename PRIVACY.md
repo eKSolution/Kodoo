@@ -11,6 +11,8 @@
 **ما يبقى على جهازك.** الإعدادات والمحادثات وذاكرة المساعد والمهام والمنبّهات والسجلات محفوظة في
 `%LOCALAPPDATA%\Kodoo`. ومفاتيح API محفوظة في Windows Credential Manager، لا في ملف ولا في سجل أبداً.
 ولقطات الشاشة في «قصّ واسأل» تبقى في الذاكرة لذلك السؤال وحده، ولا تُحفظ أبداً. ومواقيت الصلاة تُحسب على جهازك.
+وتنبيهات الجهاز تعرف من Windows ما تعرضه فقط، مثل اسم الملف الذي اكتمل تنزيله أو اسم التطبيق الذي يستخدم
+الميكروفون أو الكاميرا، دون صوت أو صورة منهما، ولا تُحفظ هذه الأسماء ولا تُرسل.
 
 **متى يتصل Kodoo بالإنترنت.** في هذه الحالات فقط:
 
@@ -36,6 +38,8 @@ Kodoo has no accounts, no ads, no analytics and no tracking. eK Solutions receiv
 `%LOCALAPPDATA%\Kodoo`. API keys are kept in Windows Credential Manager, never in a file and never in a log.
 Screenshots taken for "Crop and ask" stay in memory for that one question and are never saved.
 Prayer times are worked out on your PC.
+Device alerts learn from Windows only what they show, such as the name of a finished download or of the app using
+the microphone or camera, with no sound or picture from either; these names are not saved or sent.
 
 **When Kodoo goes online.** Only in these cases:
 
